@@ -1,0 +1,37 @@
+{
+  "model_id": "lenet5-mnist-classifier-head-v1",
+  "clean_accuracy": 0.986,
+  "target_challenge": {
+    "target_class": 8,
+    "query_limit": 20
+  },
+  "double_cases": [
+    {
+      "name": "two-output-weights",
+      "anchor": {
+        "parameter_id": "output_weights[1][10]",
+        "bit_index": 30
+      },
+      "expected_pattern": "reinforcement",
+      "question": "How can a second output-weight fault make the accuracy loss larger than either fault causes alone?"
+    },
+    {
+      "name": "output-weight-sign-change",
+      "anchor": {
+        "parameter_id": "output_weights[1][66]",
+        "bit_index": 30
+      },
+      "expected_pattern": "non_monotonic",
+      "question": "Can a second flip raise the accuracy above the result for A alone without returning it to the clean result?"
+    },
+    {
+      "name": "hidden-bias-relu",
+      "anchor": {
+        "parameter_id": "hidden_bias[4]",
+        "bit_index": 30
+      },
+      "expected_pattern": "recovery",
+      "question": "Can a second flip make ReLU hide the effect of A and bring the accuracy close to the clean result?"
+    }
+  ]
+}

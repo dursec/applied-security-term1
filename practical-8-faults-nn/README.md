@@ -111,21 +111,21 @@ an internet connection while you use them.
 #### 1. Get the complete exercise folder
 
 Clone the course repository, or download and extract its ZIP archive. Keep
-the whole `fia-nn` folder together: the notebook imports the supplied Python
-files and reads the files in `artifacts/`.
+the whole `practical-8-faults-nn` folder together: the notebook imports the
+supplied Python files and reads the files in `artifacts/`.
 
 Open a terminal in the folder containing this README, `requirements.txt` and
 `fia_nn_lab.ipynb`. In this repository, from the repository root, run:
 
 ```sh
-cd exercises/fia-nn
+cd practical-8-faults-nn
 ```
 
 If your course copy uses a different directory layout, locate the folder
 containing these files instead. On Windows you can open that folder in File
 Explorer and choose **Open in Terminal**, or type `cmd` in its address bar.
 When typing a full path, put it in quotes if it contains spaces. In Command
-Prompt, use `cd /d "C:\path\to\fia-nn"` to also change drives.
+Prompt, use `cd /d "C:\path\to\practical-8-faults-nn"` to also change drives.
 
 #### 2. Create a Python environment
 
@@ -182,7 +182,7 @@ environment and proceed to your chosen opening method below.
 
 **Option A: JupyterLab in a browser**
 
-From the `fia-nn` folder, run the command for your system.
+From the `practical-8-faults-nn` folder, run the command for your system.
 
 macOS or Linux:
 
@@ -209,7 +209,7 @@ Next time, enter the same folder and run the same launch command.
 
 **Option B: VS Code**
 
-1. Open the `fia-nn` folder in the desktop version of VS Code.
+1. Open the `practical-8-faults-nn` folder in the desktop version of VS Code.
 2. Install Microsoft's **Python** and **Jupyter** extensions.
 3. Open `fia_nn_lab.ipynb` and click **Select Kernel** at the top right.
 4. Choose **Python Environments** and the interpreter in this folder's
@@ -244,8 +244,8 @@ rerun or you clear the notebook's outputs.
 <summary>Anaconda or Miniconda</summary>
 
 Use a terminal where `conda` is available; on Windows, Anaconda Prompt is
-a convenient choice. Enter the `fia-nn` folder, then create a dedicated
-environment:
+a convenient choice. Enter the `practical-8-faults-nn` folder, then create
+a dedicated environment:
 
 ```sh
 conda create -n fia-nn python=3.12 pip
@@ -298,9 +298,9 @@ provides the notebook interface. If package installation is restricted,
 ask the course staff which Python environment to use.
 
 If Python cannot find `fia_lab.py`, check the working folder with
-`from pathlib import Path; print(Path.cwd())`. Use `%cd "/path/to/fia-nn"`
-in a temporary cell, replacing the path with the exercise folder on that
-server. These notebook commands are described in the
+`from pathlib import Path; print(Path.cwd())`. Use
+`%cd "/path/to/practical-8-faults-nn"` in a temporary cell, replacing the path
+with the exercise folder on that server. These notebook commands are described in the
 [IPython magic command reference](https://ipython.readthedocs.io/en/stable/interactive/magics.html).
 
 </details>
@@ -311,26 +311,26 @@ server. These notebook commands are described in the
 This is an optional hosted route. Use a standard CPU runtime.
 
 1. Open Colab and upload `fia_nn_lab.ipynb` using **File → Open notebook**.
-2. On your computer, create `fia-nn.zip` with a top-level `fia-nn/` folder
-   containing the lab's Python files and `artifacts/`. Leave out `.venv`
-   and the instructor's `solution/` folder.
+2. On your computer, create `practical-8-faults-nn.zip` with a top-level
+   `practical-8-faults-nn/` folder containing the lab's Python files and
+   `artifacts/`. Leave out `.venv` and `.ipynb_checkpoints/`.
 3. Upload the ZIP through Colab's **Files** panel. Add the following cell
    before the lab's Setup cell and run it:
 
 ```python
 from zipfile import ZipFile
 
-with ZipFile("/content/fia-nn.zip") as archive:
+with ZipFile("/content/practical-8-faults-nn.zip") as archive:
     archive.extractall("/content")
 
-%cd /content/fia-nn
+%cd /content/practical-8-faults-nn
 %pip install "numpy>=1.24,<3" "matplotlib>=3.7,<4"
 ```
 
 If installation asks you to restart the runtime, do so, then run
-`%cd /content/fia-nn` before the original Setup cell. If that folder no
-longer exists, upload and extract the ZIP again. Files uploaded into a
-Colab runtime are temporary; a new runtime needs the files again.
+`%cd /content/practical-8-faults-nn` before the original Setup cell. If that
+folder no longer exists, upload and extract the ZIP again. Files uploaded
+into a Colab runtime are temporary; a new runtime needs the files again.
 Continue from Setup and save or download your notebook separately. The
 [Colab FAQ](https://research.google.com/colaboratory/faq.html) explains runtime
 and notebook storage.
