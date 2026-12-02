@@ -21,3 +21,7 @@ Exploit a timing leak in MAC tag comparison: [README](practical-6-timing-attack-
 ## Practical 7: Timing attacks on AES
 
 Exploit timing leak in AES `xtime()`: [README](practical-7-timing-attacks-aes/README.md)
+
+## Practical 8: Fault attack on neural network
+
+Inject faults into a neural net: [README](practical-8-faults-nn/README.md)
