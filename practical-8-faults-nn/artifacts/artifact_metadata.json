@@ -1,0 +1,9 @@
+{
+  "model_id": "lenet5-mnist-classifier-head-v1",
+  "architecture": "LeNet-5-style MNIST network; classroom inference uses the 120-84-10 classifier head",
+  "seed": 20261112,
+  "epochs": 3,
+  "examples": 500,
+  "examples_per_class": 50,
+  "clean_accuracy": 0.986
+}
